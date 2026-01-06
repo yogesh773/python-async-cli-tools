@@ -1,0 +1,6 @@
+1, 2, 45, 55, 86, 76
+
+hii everyone
+we are learning file i/o in python
+using python.
+i like programming in python.
